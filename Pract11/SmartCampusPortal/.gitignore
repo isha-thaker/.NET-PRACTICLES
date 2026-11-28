@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+smart-campus.db
+smart-campus.db-shm
+smart-campus.db-wal

@@ -50,4 +50,4 @@ namespace StudentAdmissionManagement
             Console.ReadLine();
         }
     }
-}            
+} 
