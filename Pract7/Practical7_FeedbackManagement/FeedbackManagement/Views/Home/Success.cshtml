@@ -1,0 +1,29 @@
+@{
+    ViewBag.Title = "Feedback Submitted";
+}
+
+<div class="success-page">
+
+    <div class="success-box">
+
+        <h2>Feedback Submitted Successfully!</h2>
+
+        <p>
+            Thank you for submitting your valuable feedback.
+        </p>
+
+        <p>
+            Your feedback has been received successfully.
+        </p>
+
+        @Html.ActionLink(
+            "Back to Home",
+            "Index",
+            "Home",
+            null,
+            new { @class = "btn" }
+        )
+
+    </div>
+
+</div>

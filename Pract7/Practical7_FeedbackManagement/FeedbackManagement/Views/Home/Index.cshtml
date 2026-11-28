@@ -1,0 +1,55 @@
+@{
+    ViewBag.Title = "Home";
+}
+
+<div class="home-page">
+
+    <section class="welcome-section">
+        <h2>Welcome to Feedback Management System</h2>
+
+        <p>
+            This module allows students to submit feedback
+            and teachers to receive feedback about their teaching
+            and overall learning experience.
+        </p>
+    </section>
+
+    <section class="feedback-options">
+
+        <div class="feedback-card">
+            <h3>Student Feedback</h3>
+
+            <p>
+                Submit your feedback about the course, faculty,
+                teaching methods, and overall learning experience.
+            </p>
+
+            @Html.ActionLink(
+                "Give Student Feedback",
+                "Student",
+                "Home",
+                null,
+                new { @class = "btn" }
+            )
+        </div>
+
+        <div class="feedback-card">
+            <h3>Teacher Feedback</h3>
+
+            <p>
+                Submit feedback about the teacher's teaching methods,
+                communication, subject knowledge, and overall performance.
+            </p>
+
+            @Html.ActionLink(
+                "Give Teacher Feedback",
+                "Teacher",
+                "Home",
+                null,
+                new { @class = "btn" }
+            )
+        </div>
+
+    </section>
+
+</div>

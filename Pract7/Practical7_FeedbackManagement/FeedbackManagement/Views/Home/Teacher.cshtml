@@ -1,0 +1,60 @@
+@model FeedbackManagement.Models.Feedback
+
+@{
+    ViewBag.Title = "Teacher Feedback";
+}
+
+<div class="form-page">
+
+    <h2>Teacher Feedback Form</h2>
+
+    <p class="form-description">
+        Please provide your valuable feedback about the teacher.
+    </p>
+
+    @using (Html.BeginForm("Teacher", "Home", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.Name)
+            @Html.TextBoxFor(model => model.Name, new { @class = "form-control", placeholder = "Enter your name" })
+            @Html.ValidationMessageFor(model => model.Name, "", new { @class = "validation-message" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.Email)
+            @Html.TextBoxFor(model => model.Email, new { @class = "form-control", placeholder = "Enter your email" })
+            @Html.ValidationMessageFor(model => model.Email, "", new { @class = "validation-message" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.Rating)
+            @Html.DropDownListFor(
+                model => model.Rating,
+                new SelectList(new[]
+                {
+                    "Excellent",
+                    "Very Good",
+                    "Good",
+                    "Average",
+                    "Poor"
+                }),
+                "Select Rating",
+                new { @class = "form-control" }
+            )
+            @Html.ValidationMessageFor(model => model.Rating, "", new { @class = "validation-message" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.Comments)
+            @Html.TextAreaFor(model => model.Comments, new { @class = "form-control", rows = "5", placeholder = "Enter your feedback about the teacher" })
+            @Html.ValidationMessageFor(model => model.Comments, "", new { @class = "validation-message" })
+        </div>
+
+        <button type="submit" class="btn submit-btn">
+            Submit Teacher Feedback
+        </button>
+    }
+
+</div>

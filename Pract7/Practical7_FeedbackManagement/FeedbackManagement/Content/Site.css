@@ -1,0 +1,67 @@
+body { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f2f2f2; color: #333333; }
+.container { width: 90%; max-width: 1100px; margin: auto; }
+
+/* HEADER */
+.main-header { background-color: #4a5568; color: white; padding: 20px 0; }
+.main-header h1 { margin: 0 0 15px 0; font-size: 27px; font-weight: 600; }
+.main-header nav { display: flex; gap: 25px; }
+.main-header nav a { color: white; text-decoration: none; font-size: 15px; }
+.main-header nav a:hover { text-decoration: underline; }
+
+/* MAIN CONTENT */
+.main-content { min-height: 70vh; padding: 40px 0; }
+
+/* HOME */
+.home-page { text-align: center; }
+.welcome-section { background-color: white; padding: 30px; border: 1px solid #dddddd; border-radius: 6px; margin-bottom: 25px; }
+.welcome-section h2 { color: #3f4f63; margin-bottom: 12px; }
+.welcome-section p { color: #555555; line-height: 1.6; }
+
+/* CARDS */
+.feedback-options { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; }
+.feedback-card { background-color: white; width: 360px; padding: 25px; border: 1px solid #dddddd; border-radius: 6px; }
+.feedback-card h3 { color: #3f4f63; font-size: 21px; }
+.feedback-card p { color: #555555; line-height: 1.6; min-height: 65px; }
+
+/* BUTTON */
+.btn { display: inline-block; background-color: #607d8b; color: white !important; padding: 11px 22px; border-radius: 5px; border: none; text-decoration: none; cursor: pointer; font-size: 15px; }
+.btn:hover { background-color: #4f6874; }
+
+/* FORM */
+.form-page { background-color: white; max-width: 620px; margin: auto; padding: 35px; border: 1px solid #dddddd; border-radius: 6px; }
+.form-page h2 { color: #3f4f63; text-align: center; margin-bottom: 10px; }
+.form-description { text-align: center; color: #666666; margin-bottom: 28px; }
+
+/* FORM FIELDS */
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; color: #444444; font-weight: bold; margin-bottom: 7px; }
+.form-control { width: 100%; padding: 11px; box-sizing: border-box; border: 1px solid #cccccc; border-radius: 5px; background-color: #ffffff; font-size: 15px; }
+.form-control:focus { outline: none; border-color: #607d8b; }
+
+/* VALIDATION */
+.validation-message { display: block; color: #c0392b; font-size: 14px; margin-top: 5px; }
+.input-validation-error { border-color: #c0392b; }
+
+/* SUBMIT */
+.submit-btn { width: 100%; margin-top: 5px; }
+
+/* SUCCESS */
+.success-message { margin-top: 20px; padding: 13px; background-color: #eeeeee; color: #3f4f63; border: 1px solid #cccccc; border-radius: 5px; text-align: center; }
+
+/* FOOTER */
+.main-footer { background-color: #4a5568; color: white; text-align: center; padding: 18px 0; }
+.main-footer p { margin: 0; font-size: 14px; }
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .main-header nav { flex-direction: column; gap: 8px; }
+  .feedback-card { width: auto; }
+  .form-page { width: 90%; padding: 25px; }
+}
+
+/* SUCCESS PAGE */
+.success-page { min-height: 60vh; display: flex; justify-content: center; align-items: center; }
+.success-box { background-color: white; width: 600px; padding: 45px; text-align: center; border: 1px solid #dddddd; border-radius: 6px; }
+.success-box h2 { color: #3f4f63; margin-bottom: 15px; }
+.success-box p { color: #555555; font-size: 16px; line-height: 1.6; margin-bottom: 10px; }
+.success-box .btn { margin-top: 20px; }
